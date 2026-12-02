@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "polymarket-smart-money": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.apify.com/?actors=raptordata/polymarket-whale-tracker",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_API_TOKEN"
+      ]
+    }
+  }
+}
